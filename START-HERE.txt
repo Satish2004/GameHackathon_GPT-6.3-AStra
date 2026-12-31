@@ -1,0 +1,22 @@
+RAIPUR RUMBLE
+Satish vs Akhil
+
+1. Extract the entire ZIP.
+2. Open Play-Raipur.html in Chrome, Edge or another WebGL 2 browser.
+3. Select Start fight, Street race or Free roam.
+
+You can play offline without installing anything. If the browser cannot
+start the 3D scene, enable graphics acceleration and reopen the game.
+
+For racing, use W to accelerate, A and D to steer, S to brake and Shift
+for nitro. Press C to switch chase cameras. This edition includes the
+steadier race camera and gentler high-speed steering.
+
+For fights, move with WASD, punch with J, kick with K, guard with L,
+dodge with Space and use F for a charged Fury strike. Press Esc to pause.
+
+Raipur Rumble.html is the same game with original-quality PNG textures.
+README.md covers touch controls, game settings and development.
+The dist folder is the website build. Use the standalone HTML files
+above for offline play. The source, original artwork, tests, previews
+and third-party licenses are included.

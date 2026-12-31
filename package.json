@@ -1,0 +1,21 @@
+{
+  "name": "raipur-rumble",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build && node tools/standalone.mjs",
+    "compact": "npm run build && python3 tools/compact.py",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter-tight": "5.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.5"
+  }
+}
